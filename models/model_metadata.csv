@@ -1,0 +1,6 @@
+,0
+model_name,Linear Regression
+test_rmse,19830.709466388864
+test_r2,0.9076814832182043
+n_features,188
+training_samples,1164
